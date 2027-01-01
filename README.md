@@ -1,13 +1,36 @@
-# Rivers & Roots band page
+# Rivers & Roots website
 
-Single-file website (HTML, CSS and JavaScript in one file). Images are embedded, so no other files are needed.
+Keep `index.html` and the `images` folder together.
 
-## Publish with GitHub Pages
-1. In the "web templates" repository, create a folder named `rivers-and-roots` and upload `index.html`.
-2. Go to Settings > Pages.
-3. Under "Build and deployment", choose Source: "Deploy from a branch", Branch: `main`, Folder: `/ (root)` or `/rivers-and-roots` if you placed it in a subfolder, then Save.
-4. After about a minute the page is live at `https://<your-username>.github.io/web-templates/rivers-and-roots/`.
+## Change a picture
+Save your new photo in `images` with the same file name as the one you are replacing. For a different name, change it in `index.html` too.
 
-## Before sharing
-- Replace the placeholder text, show details, member names and contact details.
-- Replace the placeholder artwork with real photos (see the "EDIT IMAGES HERE" note in the code).
+| File in images/ | Used in |
+|---|---|
+| placeholder-1-river-sunset.svg | Slideshow placeholder |
+| placeholder-2-sound-wave.svg | About picture and slideshow |
+| placeholder-3-river-layers.svg | Concerts picture and slideshow |
+| placeholder-4-deep-roots.svg | Slideshow placeholder |
+| hero-1-christmas-group.jpg | Top slideshow |
+| hero-2-white-lineup.jpg | Top slideshow |
+| hero-3-flower-canopy-group.jpg | Top slideshow |
+| gallery-01-five-vocalists-singing-at-microphones.jpg | Gallery |
+| gallery-02-guitarist-smiling-at-the-band-with-bass-and-keys.jpg | Gallery |
+| gallery-03-close-up-of-an-acoustic-guitar-being-played.jpg | Gallery |
+| gallery-04-drummer-and-electric-guitarist-performing.jpg | Gallery |
+| gallery-05-four-vocalists-singing-together.jpg | Gallery |
+| gallery-06-acoustic-guitarist-performing.jpg | Gallery |
+| gallery-07-hands-on-a-keyboard.jpg | Gallery |
+| gallery-08-electric-guitarist-and-drummer.jpg | Gallery |
+| gallery-09-vocalists-with-a-guitarist-behind-them.jpg | Gallery |
+| gallery-10-guitarist-looking-down-at-the-fretboard.jpg | Gallery |
+| gallery-11-guitarist-bassist-and-keyboardist-playing.jpg | Gallery |
+| gallery-12-guitar-drums-and-keys-on-stage.jpg | Gallery |
+
+## Still to fill in
+- Text, show dates and member details (placeholders).
+- `BOOKING_EMAIL` and `BOOKING_KEY` in `index.html` (free key from web3forms.com).
+- Music covers (optional): add `cover-1.jpg`, `cover-2.jpg` and `cover-3.jpg` to `images`.
+
+## Publish
+Upload `index.html` and the whole `images` folder to the same folder in your GitHub repo, then turn on Pages under Settings > Pages.
